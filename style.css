@@ -324,3 +324,16 @@ footer {
         height: 320px;
     }
 }
+.project-link {
+    display: inline-block;
+    margin-top: 18px;
+    color: #60a5fa;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.project-link:hover {
+    color: #ffffff;
+    transform: translateX(5px);
+}
