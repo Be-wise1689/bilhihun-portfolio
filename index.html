@@ -3,14 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Bilhihun Befikadu - Computer Science Student, Aspiring Cybersecurity Professional and Junior Web Developer.">
-    <title>Bilhihun Befikadu | Personal Portfolio</title>
 
+    <!-- SEO Metadata -->
+    <meta name="description" content="Explore the portfolio of Bilhihun Befikadu, a Computer Science student at Arba Minch University, aspiring cybersecurity professional and junior web developer.">
+    
+    <meta name="keywords" content="Bilhihun Befikadu, Computer Science Student, Cybersecurity, Web Development, Python, HTML, CSS, Ethiopia, Arba Minch University">
+
+    <meta name="author" content="Bilhihun Befikadu">
+    <meta name="robots" content="index, follow">
+
+    <!-- Social Media Sharing -->
+    <meta property="og:title" content="Bilhihun Befikadu | Portfolio">
+    <meta property="og:description" content="Computer Science Student | Aspiring Cybersecurity Professional | Junior Web Developer">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://be-wise1689.github.io/bilhihun-portfolio/">
+    <meta property="og:image" content="https://be-wise1689.github.io/bilhihun-portfolio/profile.png">
+
+    <!-- Browser Theme -->
+    <meta name="theme-color" content="#0b1120">
+
+    <title>Bilhihun Befikadu | Cybersecurity & Web Development Portfolio</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon -->
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="shortcut icon" href="favicon.ico">
 </head>
-
 <body>
 
     <!-- Navigation -->
@@ -189,36 +209,46 @@
     </section>
 
     <!-- Contact Section -->
-   <section class="contact section" id="contact">
-        <p class="section-label">LET'S CONNECT</p>
-        <h2>Contact Me</h2>
+    <section class="contact section" id="contact">
+         <p class="section-label">LET'S CONNECT</p>
+         <h2>Contact Me</h2>
+         <p>Have a question or project idea? Send me a message.</p>
 
-        <p>
-          Interested in working together, discussing a project,
-          or sharing an opportunity? Feel free to contact me.
-        </p>
+        <form id="contactForm" class="contact-form">
 
-        <div class="contact-links">
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required
+            >
 
-           <a href="mailto:bilhihunbefikadu@gmail.com" class="contact-btn">
-              Email Me
-           </a>
+            <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required
+            >
 
-           <a href="https://github.com/Be-wise1689"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="contact-btn">
-              GitHub
-           </a>
+            <input
+                type="text"
+                id="subject"
+                placeholder="Subject"
+                required
+         >
 
-           <a href="https://www.linkedin.com/in/bilhihun-befikadu-a5bb70405/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="contact-btn">
-              LinkedIn
-           </a>
+            <textarea
+                id="message"
+                placeholder="Write your message..."
+                rows="6"
+                required
+            ></textarea>
 
-        </div>
+             <button type="submit" class="contact-btn">
+                  Send Message
+             </button>
+
+        </form>
     </section>
 
     <!-- Footer -->
@@ -227,6 +257,10 @@
         <p>Learning | Building | Growing</p>
     </footer>
 
+    <!-- Back to Top Button -->
+    <button id="backToTop" title="Back to top" aria-label="Back to top">
+     ↑
+    </button>
     <script src="script.js"></script>
 
 </body>
